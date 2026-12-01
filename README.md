@@ -20,7 +20,7 @@ The seeded queries cover all three connectors:
 
 - JDK 21
 - Maven 3.9 or newer
-- Internet access on the first build to download Data Query `1.0.0` from the AppJars Maven repository and the remaining dependencies
+- Internet access on the first build to download Data Query `1.0.2` from the AppJars Maven repository and the remaining dependencies
 
 Docker is not required.
 
