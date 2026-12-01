@@ -53,7 +53,7 @@ public class HomeView extends VerticalLayout implements HasDynamicTitle {
 
   private static final String APPJARS_SITE_URL = "https://www.appjars.com";
   private static final String GITHUB_ORG_URL = "https://github.com/AppJars";
-  private static final String DOCS_URL = "https://docs.appjars.com";
+  private static final String DOCS_URL = "https://docs.appjars.com/data-query/overview/";
 
   private final RouteConfigurer routeConfigurer;
 
