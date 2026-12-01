@@ -140,12 +140,6 @@
             <groupId>com.appjars</groupId>
             <artifactId>appjars-data-query-business-impl</artifactId>
             <version>${appjars.data-query.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.springframework.boot</groupId>
-                    <artifactId>spring-boot-starter-log4j2</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
 
         <dependency>
